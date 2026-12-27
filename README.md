@@ -1,4 +1,4 @@
-# lab2-team-55111-solo
+# Notes App v2 (maintained by A)
 - calc.py: basic math functions
 
 - greet.py: greeting functions
